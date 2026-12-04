@@ -1,0 +1,56 @@
+[
+  {
+    "customer_id": "CUST-10900",
+    "customer_email": "grace.tanaka0@example.com",
+    "customer_name": "Grace Tanaka",
+    "subject": "Bug: save button does nothing",
+    "description": "Steps to reproduce: open settings, change the name, click save. Expected: saved. Actual: nothing happens.",
+    "category": "bug_report",
+    "priority": "high",
+    "status": "waiting_customer",
+    "tags": [
+      "mobile"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 120",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-10900",
+    "customer_email": "bad",
+    "customer_name": "Grace Tanaka",
+    "subject": "Bug: save button does nothing",
+    "description": "Steps to reproduce: open settings, change the name, click save. Expected: saved. Actual: nothing happens.",
+    "category": "bug_report",
+    "priority": "high",
+    "status": "waiting_customer",
+    "tags": [
+      "mobile"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 120",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-MIXED-2",
+    "customer_email": "grace.tanaka0@example.com",
+    "customer_name": "Grace Tanaka",
+    "subject": "Bug: save button does nothing",
+    "description": "Steps to reproduce: open settings, change the name, click save. Expected: saved. Actual: nothing happens.",
+    "category": "bug_report",
+    "priority": "high",
+    "status": "waiting_customer",
+    "tags": [
+      "mobile"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Chrome 120",
+      "device_type": "mobile"
+    }
+  }
+]

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Tickets</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Support Tickets</h1>
+    <div class="actions">
+      <button id="btn-import" class="btn">Import</button>
+      <button id="btn-new" class="btn primary">New ticket</button>
+    </div>
+  </header>
+
+  <div id="toasts" role="status" aria-live="polite"></div>
+
+  <main>
+    <section class="filters" aria-label="Filters">
+      <input id="f-q" type="search" placeholder="Search subject or description" maxlength="200">
+      <select id="f-category"><option value="">All categories</option></select>
+      <select id="f-priority"><option value="">All priorities</option></select>
+      <select id="f-status"><option value="">All statuses</option></select>
+      <button id="f-clear" class="btn">Clear</button>
+    </section>
+
+    <p id="summary" class="muted"></p>
+    <div id="list" class="list"></div>
+    <nav class="pager">
+      <button id="prev" class="btn">&larr; Prev</button>
+      <span id="page" class="muted"></span>
+      <button id="next" class="btn">Next &rarr;</button>
+    </nav>
+  </main>
+
+  <!-- Detail -->
+  <dialog id="dlg-detail"><div id="detail"></div></dialog>
+
+  <!-- Create / edit -->
+  <dialog id="dlg-form">
+    <form id="form" novalidate>
+      <h2 id="form-title"></h2>
+      <div id="form-fields"></div>
+      <div class="dlg-actions">
+        <button type="button" class="btn" data-close>Cancel</button>
+        <button type="submit" class="btn primary">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Import -->
+  <dialog id="dlg-import">
+    <form id="import-form">
+      <h2>Bulk import</h2>
+      <p class="muted">CSV, JSON or XML file (max 5 MB, 1000 records).</p>
+      <label>File <input id="import-file" type="file" accept=".csv,.json,.xml" required></label>
+      <label class="check"><input id="import-classify" type="checkbox"> Auto-classify imported tickets</label>
+      <div id="import-result"></div>
+      <div class="dlg-actions">
+        <button type="button" class="btn" data-close>Close</button>
+        <button type="submit" class="btn primary">Import</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

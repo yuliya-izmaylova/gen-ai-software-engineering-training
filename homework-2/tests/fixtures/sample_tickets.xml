@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tickets>
+  <ticket>
+    <customer_id>CUST-1300</customer_id>
+    <customer_email>dave.nguyen0@example.com</customer_email>
+    <customer_name>Dave Nguyen</customer_name>
+    <subject>Locked out after failed attempts</subject>
+    <description>My account is locked out after too many attempts. Please help me sign in again.</description>
+    <category>account_access</category>
+    <priority>medium</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent.ben</assigned_to>
+    <metadata>
+      <source>phone</source>
+      <browser>Chrome 120</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1301</customer_id>
+    <customer_email>eve.kowalski1@example.com</customer_email>
+    <customer_name>Eve Kowalski</customer_name>
+    <subject>App crashes on startup</subject>
+    <description>The mobile app crashes immediately after the splash screen with an error dialog.</description>
+    <status>new</status>
+    <assigned_to>agent.ben</assigned_to>
+    <tags><tag>billing</tag><tag>ui</tag><tag>mobile</tag></tags>
+    <metadata>
+      <source>email</source>
+      <browser>Firefox 121</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1302</customer_id>
+    <customer_email>grace.stone2@example.com</customer_email>
+    <customer_name>Grace Stone</customer_name>
+    <subject>Dashboard is very slow</subject>
+    <description>Loading the dashboard takes over a minute and sometimes shows a timeout error.</description>
+    <category>technical_issue</category>
+    <priority>urgent</priority>
+    <status>new</status>
+    <assigned_to>agent.carla</assigned_to>
+    <metadata>
+      <source>api</source>
+      <browser>Chrome 120</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1303</customer_id>
+    <customer_email>heidi.tanaka3@example.com</customer_email>
+    <customer_name>Heidi Tanaka</customer_name>
+    <subject>Export fails with exception</subject>
+    <description>Exporting a report fails with an exception and nothing is downloaded.</description>
+    <status>resolved</status>
+    <assigned_to>agent.ben</assigned_to>
+    <tags><tag>ui</tag><tag>login</tag><tag>billing</tag></tags>
+    <metadata>
+      <source>email</source>
+      <browser>Safari 17</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1304</customer_id>
+    <customer_email>alice.nguyen4@example.com</customer_email>
+    <customer_name>Alice Nguyen</customer_name>
+    <subject>Production down for our team</subject>
+    <description>Critical: production is down for all our users, we see 500 errors everywhere.</description>
+    <category>technical_issue</category>
+    <priority>low</priority>
+    <status>new</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>api</tag><tag>ui</tag><tag>regression</tag></tags>
+    <metadata>
+      <source>chat</source>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1305</customer_id>
+    <customer_email>judy.meyer5@example.com</customer_email>
+    <customer_name>Judy Meyer</customer_name>
+    <subject>Refund for double charge</subject>
+    <description>I was charged twice for my subscription this month and would like a refund.</description>
+    <status>waiting_customer</status>
+    <assigned_to>agent.carla</assigned_to>
+    <tags><tag>login</tag><tag>mobile</tag><tag>regression</tag></tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Safari 17</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1306</customer_id>
+    <customer_email>carol.meyer6@example.com</customer_email>
+    <customer_name>Carol Meyer</customer_name>
+    <subject>Invoice shows wrong VAT number</subject>
+    <description>The invoice for last month has the wrong VAT number, please issue a corrected one.</description>
+    <category>billing_question</category>
+    <priority>urgent</priority>
+    <status>resolved</status>
+    <tags><tag>regression</tag><tag>vip</tag></tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Edge 120</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1307</customer_id>
+    <customer_email>heidi.rivera7@example.com</customer_email>
+    <customer_name>Heidi Rivera</customer_name>
+    <subject>Payment declined on credit card</subject>
+    <description>My payment was declined although the credit card is valid. Billing page is stuck.</description>
+    <status>new</status>
+    <tags><tag>mobile</tag><tag>vip</tag><tag>regression</tag></tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Edge 120</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1308</customer_id>
+    <customer_email>alice.stone8@example.com</customer_email>
+    <customer_name>Alice Stone</customer_name>
+    <subject>Question about annual billing</subject>
+    <description>Can we switch to annual billing and get a receipt for the remaining months?</description>
+    <category>billing_question</category>
+    <priority>low</priority>
+    <status>resolved</status>
+    <assigned_to>agent.carla</assigned_to>
+    <tags><tag>login</tag><tag>regression</tag></tags>
+    <metadata>
+      <source>phone</source>
+      <browser>Firefox 121</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1309</customer_id>
+    <customer_email>eve.stone9@example.com</customer_email>
+    <customer_name>Eve Stone</customer_name>
+    <subject>Please add dark mode</subject>
+    <description>It would be nice to have a dark mode. This is a minor suggestion for the next release.</description>
+    <status>new</status>
+    <metadata>
+      <source>email</source>
+      <browser>Edge 120</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1310</customer_id>
+    <customer_email>judy.okafor10@example.com</customer_email>
+    <customer_name>Judy Okafor</customer_name>
+    <subject>Feature request: CSV export</subject>
+    <description>A feature request: allow exporting the ticket list to CSV. Important for our audits.</description>
+    <category>feature_request</category>
+    <priority>high</priority>
+    <status>resolved</status>
+    <tags><tag>regression</tag><tag>api</tag></tags>
+    <metadata>
+      <source>email</source>
+      <browser>Edge 120</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1311</customer_id>
+    <customer_email>heidi.tanaka11@example.com</customer_email>
+    <customer_name>Heidi Tanaka</customer_name>
+    <subject>Enhancement for search filters</subject>
+    <description>An enhancement to combine search filters would improve our daily workflow a lot.</description>
+    <status>resolved</status>
+    <assigned_to>agent.carla</assigned_to>
+    <metadata>
+      <source>phone</source>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1312</customer_id>
+    <customer_email>grace.kowalski12@example.com</customer_email>
+    <customer_name>Grace Kowalski</customer_name>
+    <subject>Bug: save button does nothing</subject>
+    <description>Steps to reproduce: open settings, change the name, click save. Expected: saved. Actual: nothing happens.</description>
+    <category>bug_report</category>
+    <priority>medium</priority>
+    <status>in_progress</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>login</tag><tag>regression</tag></tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Edge 120</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1313</customer_id>
+    <customer_email>frank.stone13@example.com</customer_email>
+    <customer_name>Frank Stone</customer_name>
+    <subject>Regression in invoice PDF layout</subject>
+    <description>Since the last update the PDF layout is broken. Steps to reproduce: download any invoice. This is a regression.</description>
+    <status>in_progress</status>
+    <assigned_to>agent.carla</assigned_to>
+    <tags><tag>vip</tag></tags>
+    <metadata>
+      <source>api</source>
+      <browser>Edge 120</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1314</customer_id>
+    <customer_email>frank.okafor14@example.com</customer_email>
+    <customer_name>Frank Okafor</customer_name>
+    <subject>Cosmetic issue on profile page</subject>
+    <description>A minor cosmetic glitch: the avatar is a few pixels off on the profile page.</description>
+    <category>other</category>
+    <priority>low</priority>
+    <status>new</status>
+    <assigned_to>agent.carla</assigned_to>
+    <metadata>
+      <source>web_form</source>
+      <browser>Safari 17</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1315</customer_id>
+    <customer_email>heidi.okafor15@example.com</customer_email>
+    <customer_name>Heidi Okafor</customer_name>
+    <subject>Security concern with shared link</subject>
+    <description>I noticed a security problem: shared links are accessible without any login. Urgent please.</description>
+    <status>waiting_customer</status>
+    <assigned_to>agent.carla</assigned_to>
+    <tags><tag>mobile</tag><tag>regression</tag></tags>
+    <metadata>
+      <source>email</source>
+      <browser>Safari 17</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1316</customer_id>
+    <customer_email>judy.okafor16@example.com</customer_email>
+    <customer_name>Judy Okafor</customer_name>
+    <subject>General feedback</subject>
+    <description>Thanks for the great support last week, just wanted to say hello and share some feedback.</description>
+    <category>other</category>
+    <priority>medium</priority>
+    <status>closed</status>
+    <assigned_to>agent.ben</assigned_to>
+    <metadata>
+      <source>web_form</source>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1317</customer_id>
+    <customer_email>carol.okafor17@example.com</customer_email>
+    <customer_name>Carol Okafor</customer_name>
+    <subject>Blocking issue for release</subject>
+    <description>This is blocking our release, we need an answer asap about the API rate limits.</description>
+    <status>waiting_customer</status>
+    <tags><tag>mobile</tag><tag>regression</tag></tags>
+    <metadata>
+      <source>email</source>
+      <browser>Edge 120</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1318</customer_id>
+    <customer_email>bob.rivera18@example.com</customer_email>
+    <customer_name>Bob Rivera</customer_name>
+    <subject>Cannot login to my account</subject>
+    <description>I can't access my account since this morning. The login page says the password is wrong.</description>
+    <category>account_access</category>
+    <priority>medium</priority>
+    <status>new</status>
+    <tags><tag>api</tag><tag>mobile</tag><tag>vip</tag></tags>
+    <metadata>
+      <source>api</source>
+      <browser>Firefox 121</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1319</customer_id>
+    <customer_email>heidi.okafor19@example.com</customer_email>
+    <customer_name>Heidi Okafor</customer_name>
+    <subject>Password reset email never arrives</subject>
+    <description>I requested a password reset three times but no email arrived in my inbox.</description>
+    <status>new</status>
+    <metadata>
+      <source>phone</source>
+      <browser>Firefox 121</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1320</customer_id>
+    <customer_email>judy.nguyen20@example.com</customer_email>
+    <customer_name>Judy Nguyen</customer_name>
+    <subject>2FA code not accepted</subject>
+    <description>Two-factor codes from my authenticator app are rejected every time I sign in.</description>
+    <category>account_access</category>
+    <priority>medium</priority>
+    <status>new</status>
+    <tags><tag>login</tag><tag>mobile</tag></tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Safari 17</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1321</customer_id>
+    <customer_email>eve.silva21@example.com</customer_email>
+    <customer_name>Eve Silva</customer_name>
+    <subject>Locked out after failed attempts</subject>
+    <description>My account is locked out after too many attempts. Please help me sign in again.</description>
+    <status>new</status>
+    <assigned_to>agent.ben</assigned_to>
+    <tags><tag>billing</tag><tag>login</tag></tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Chrome 120</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1322</customer_id>
+    <customer_email>carol.kowalski22@example.com</customer_email>
+    <customer_name>Carol Kowalski</customer_name>
+    <subject>App crashes on startup</subject>
+    <description>The mobile app crashes immediately after the splash screen with an error dialog.</description>
+    <category>technical_issue</category>
+    <priority>urgent</priority>
+    <status>in_progress</status>
+    <assigned_to>agent.carla</assigned_to>
+    <tags><tag>login</tag><tag>ui</tag><tag>mobile</tag></tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Edge 120</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1323</customer_id>
+    <customer_email>ivan.okafor23@example.com</customer_email>
+    <customer_name>Ivan Okafor</customer_name>
+    <subject>Dashboard is very slow</subject>
+    <description>Loading the dashboard takes over a minute and sometimes shows a timeout error.</description>
+    <status>waiting_customer</status>
+    <assigned_to>agent.anna</assigned_to>
+    <tags><tag>api</tag></tags>
+    <metadata>
+      <source>web_form</source>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1324</customer_id>
+    <customer_email>bob.kowalski24@example.com</customer_email>
+    <customer_name>Bob Kowalski</customer_name>
+    <subject>Export fails with exception</subject>
+    <description>Exporting a report fails with an exception and nothing is downloaded.</description>
+    <category>technical_issue</category>
+    <priority>urgent</priority>
+    <status>new</status>
+    <assigned_to>agent.carla</assigned_to>
+    <tags><tag>billing</tag></tags>
+    <metadata>
+      <source>phone</source>
+      <browser>Chrome 120</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1325</customer_id>
+    <customer_email>heidi.rivera25@example.com</customer_email>
+    <customer_name>Heidi Rivera</customer_name>
+    <subject>Production down for our team</subject>
+    <description>Critical: production is down for all our users, we see 500 errors everywhere.</description>
+    <status>new</status>
+    <assigned_to>agent.carla</assigned_to>
+    <tags><tag>mobile</tag><tag>ui</tag></tags>
+    <metadata>
+      <source>web_form</source>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1326</customer_id>
+    <customer_email>grace.stone26@example.com</customer_email>
+    <customer_name>Grace Stone</customer_name>
+    <subject>Refund for double charge</subject>
+    <description>I was charged twice for my subscription this month and would like a refund.</description>
+    <category>billing_question</category>
+    <priority>urgent</priority>
+    <status>new</status>
+    <tags><tag>api</tag><tag>login</tag></tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Chrome 120</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1327</customer_id>
+    <customer_email>dave.kowalski27@example.com</customer_email>
+    <customer_name>Dave Kowalski</customer_name>
+    <subject>Invoice shows wrong VAT number</subject>
+    <description>The invoice for last month has the wrong VAT number, please issue a corrected one.</description>
+    <status>new</status>
+    <assigned_to>agent.carla</assigned_to>
+    <metadata>
+      <source>email</source>
+      <browser>Firefox 121</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1328</customer_id>
+    <customer_email>carol.stone28@example.com</customer_email>
+    <customer_name>Carol Stone</customer_name>
+    <subject>Payment declined on credit card</subject>
+    <description>My payment was declined although the credit card is valid. Billing page is stuck.</description>
+    <category>billing_question</category>
+    <priority>low</priority>
+    <status>resolved</status>
+    <assigned_to>agent.carla</assigned_to>
+    <tags><tag>vip</tag><tag>regression</tag><tag>mobile</tag></tags>
+    <metadata>
+      <source>api</source>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1329</customer_id>
+    <customer_email>ivan.tanaka29@example.com</customer_email>
+    <customer_name>Ivan Tanaka</customer_name>
+    <subject>Question about annual billing</subject>
+    <description>Can we switch to annual billing and get a receipt for the remaining months?</description>
+    <status>new</status>
+    <assigned_to>agent.ben</assigned_to>
+    <tags><tag>api</tag><tag>vip</tag></tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Firefox 121</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+</tickets>
