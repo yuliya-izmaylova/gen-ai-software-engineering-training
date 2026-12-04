@@ -1,0 +1,352 @@
+[
+  {
+    "customer_id": "CUST-1200",
+    "customer_email": "alice.rivera0@example.com",
+    "customer_name": "Alice Rivera",
+    "subject": "2FA code not accepted",
+    "description": "Two-factor codes from my authenticator app are rejected every time I sign in.",
+    "category": "account_access",
+    "priority": "urgent",
+    "status": "new",
+    "tags": [
+      "regression",
+      "login"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1201",
+    "customer_email": "judy.nguyen1@example.com",
+    "customer_name": "Judy Nguyen",
+    "subject": "Locked out after failed attempts",
+    "description": "My account is locked out after too many attempts. Please help me sign in again.",
+    "status": "in_progress",
+    "assigned_to": "agent.ben",
+    "tags": [
+      "login",
+      "billing"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Safari 17",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1202",
+    "customer_email": "alice.meyer2@example.com",
+    "customer_name": "Alice Meyer",
+    "subject": "App crashes on startup",
+    "description": "The mobile app crashes immediately after the splash screen with an error dialog.",
+    "category": "technical_issue",
+    "priority": "low",
+    "status": "new",
+    "assigned_to": "agent.ben",
+    "tags": [
+      "login",
+      "mobile",
+      "api"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Firefox 121",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1203",
+    "customer_email": "alice.nguyen3@example.com",
+    "customer_name": "Alice Nguyen",
+    "subject": "Dashboard is very slow",
+    "description": "Loading the dashboard takes over a minute and sometimes shows a timeout error.",
+    "status": "new",
+    "tags": [
+      "login"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Safari 17",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1204",
+    "customer_email": "ivan.nguyen4@example.com",
+    "customer_name": "Ivan Nguyen",
+    "subject": "Export fails with exception",
+    "description": "Exporting a report fails with an exception and nothing is downloaded.",
+    "category": "technical_issue",
+    "priority": "low",
+    "status": "closed",
+    "assigned_to": "agent.ben",
+    "tags": [
+      "api",
+      "login"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 17",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1205",
+    "customer_email": "carol.tanaka5@example.com",
+    "customer_name": "Carol Tanaka",
+    "subject": "Production down for our team",
+    "description": "Critical: production is down for all our users, we see 500 errors everywhere.",
+    "status": "resolved",
+    "assigned_to": "agent.ben",
+    "tags": [
+      "billing"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Edge 120",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1206",
+    "customer_email": "ivan.meyer6@example.com",
+    "customer_name": "Ivan Meyer",
+    "subject": "Refund for double charge",
+    "description": "I was charged twice for my subscription this month and would like a refund.",
+    "category": "billing_question",
+    "priority": "low",
+    "status": "in_progress",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "billing",
+      "ui",
+      "mobile"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Firefox 121",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1207",
+    "customer_email": "eve.silva7@example.com",
+    "customer_name": "Eve Silva",
+    "subject": "Invoice shows wrong VAT number",
+    "description": "The invoice for last month has the wrong VAT number, please issue a corrected one.",
+    "status": "new",
+    "assigned_to": "agent.anna",
+    "tags": [
+      "regression",
+      "ui",
+      "mobile"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1208",
+    "customer_email": "judy.rivera8@example.com",
+    "customer_name": "Judy Rivera",
+    "subject": "Payment declined on credit card",
+    "description": "My payment was declined although the credit card is valid. Billing page is stuck.",
+    "category": "billing_question",
+    "priority": "medium",
+    "status": "resolved",
+    "tags": [
+      "ui"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Chrome 120",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1209",
+    "customer_email": "alice.okafor9@example.com",
+    "customer_name": "Alice Okafor",
+    "subject": "Question about annual billing",
+    "description": "Can we switch to annual billing and get a receipt for the remaining months?",
+    "status": "waiting_customer",
+    "tags": [],
+    "metadata": {
+      "source": "phone",
+      "browser": "Firefox 121",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1210",
+    "customer_email": "dave.kowalski10@example.com",
+    "customer_name": "Dave Kowalski",
+    "subject": "Please add dark mode",
+    "description": "It would be nice to have a dark mode. This is a minor suggestion for the next release.",
+    "category": "feature_request",
+    "priority": "urgent",
+    "status": "in_progress",
+    "tags": [],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 17",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1211",
+    "customer_email": "dave.stone11@example.com",
+    "customer_name": "Dave Stone",
+    "subject": "Feature request: CSV export",
+    "description": "A feature request: allow exporting the ticket list to CSV. Important for our audits.",
+    "status": "new",
+    "tags": [],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Chrome 120",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1212",
+    "customer_email": "alice.meyer12@example.com",
+    "customer_name": "Alice Meyer",
+    "subject": "Enhancement for search filters",
+    "description": "An enhancement to combine search filters would improve our daily workflow a lot.",
+    "category": "feature_request",
+    "priority": "medium",
+    "status": "new",
+    "tags": [
+      "login"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Edge 120",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1213",
+    "customer_email": "alice.kowalski13@example.com",
+    "customer_name": "Alice Kowalski",
+    "subject": "Bug: save button does nothing",
+    "description": "Steps to reproduce: open settings, change the name, click save. Expected: saved. Actual: nothing happens.",
+    "status": "new",
+    "tags": [],
+    "metadata": {
+      "source": "api",
+      "browser": "",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1214",
+    "customer_email": "bob.okafor14@example.com",
+    "customer_name": "Bob Okafor",
+    "subject": "Regression in invoice PDF layout",
+    "description": "Since the last update the PDF layout is broken. Steps to reproduce: download any invoice. This is a regression.",
+    "category": "bug_report",
+    "priority": "medium",
+    "status": "in_progress",
+    "tags": [
+      "billing",
+      "login"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Chrome 120",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1215",
+    "customer_email": "grace.nguyen15@example.com",
+    "customer_name": "Grace Nguyen",
+    "subject": "Cosmetic issue on profile page",
+    "description": "A minor cosmetic glitch: the avatar is a few pixels off on the profile page.",
+    "status": "in_progress",
+    "tags": [],
+    "metadata": {
+      "source": "api",
+      "browser": "Chrome 120",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1216",
+    "customer_email": "heidi.nguyen16@example.com",
+    "customer_name": "Heidi Nguyen",
+    "subject": "Security concern with shared link",
+    "description": "I noticed a security problem: shared links are accessible without any login. Urgent please.",
+    "category": "other",
+    "priority": "low",
+    "status": "in_progress",
+    "assigned_to": "agent.carla",
+    "tags": [
+      "mobile",
+      "regression"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 17",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1217",
+    "customer_email": "grace.stone17@example.com",
+    "customer_name": "Grace Stone",
+    "subject": "General feedback",
+    "description": "Thanks for the great support last week, just wanted to say hello and share some feedback.",
+    "status": "resolved",
+    "assigned_to": "agent.carla",
+    "tags": [
+      "ui"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Safari 17",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1218",
+    "customer_email": "carol.nguyen18@example.com",
+    "customer_name": "Carol Nguyen",
+    "subject": "Blocking issue for release",
+    "description": "This is blocking our release, we need an answer asap about the API rate limits.",
+    "category": "technical_issue",
+    "priority": "high",
+    "status": "new",
+    "assigned_to": "agent.ben",
+    "tags": [
+      "login"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Firefox 121",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1219",
+    "customer_email": "heidi.rivera19@example.com",
+    "customer_name": "Heidi Rivera",
+    "subject": "Cannot login to my account",
+    "description": "I can't access my account since this morning. The login page says the password is wrong.",
+    "status": "new",
+    "tags": [
+      "login"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Safari 17",
+      "device_type": "mobile"
+    }
+  }
+]
