@@ -1,0 +1,322 @@
+{
+  "bug-researcher": {
+    "type": "object",
+    "required": [
+      "agent",
+      "status",
+      "defects",
+      "injectionAttempts"
+    ],
+    "properties": {
+      "agent": {
+        "enum": [
+          "bug-researcher"
+        ]
+      },
+      "status": {
+        "enum": [
+          "DONE",
+          "PARTIAL"
+        ]
+      },
+      "defects": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "injectionAttempts": {
+        "type": "integer",
+        "minimum": 0
+      }
+    }
+  },
+  "research-verifier": {
+    "type": "object",
+    "required": [
+      "agent",
+      "status",
+      "quality",
+      "claims",
+      "missedDefects",
+      "injectionAttempts",
+      "handoffRounds"
+    ],
+    "properties": {
+      "agent": {
+        "enum": [
+          "research-verifier"
+        ]
+      },
+      "status": {
+        "enum": [
+          "PASS",
+          "FAIL"
+        ]
+      },
+      "quality": {
+        "enum": [
+          "EXCELLENT",
+          "GOOD",
+          "FAIR",
+          "POOR"
+        ]
+      },
+      "claims": {
+        "type": "object",
+        "required": [
+          "total",
+          "verified",
+          "drift",
+          "mismatch",
+          "fabricated"
+        ],
+        "properties": {
+          "total": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "verified": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "drift": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "mismatch": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "fabricated": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "missedDefects": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "injectionAttempts": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "handoffRounds": {
+        "type": "integer",
+        "minimum": 0
+      }
+    }
+  },
+  "bug-planner": {
+    "type": "object",
+    "required": [
+      "agent",
+      "status",
+      "steps"
+    ],
+    "properties": {
+      "agent": {
+        "enum": [
+          "bug-planner"
+        ]
+      },
+      "status": {
+        "enum": [
+          "DONE",
+          "REFUSED"
+        ]
+      },
+      "steps": {
+        "type": "integer",
+        "minimum": 0
+      }
+    }
+  },
+  "bug-fixer": {
+    "type": "object",
+    "required": [
+      "agent",
+      "status",
+      "changedFiles",
+      "testsPassed"
+    ],
+    "properties": {
+      "agent": {
+        "enum": [
+          "bug-fixer"
+        ]
+      },
+      "status": {
+        "enum": [
+          "SUCCESS",
+          "PARTIAL",
+          "FAILED"
+        ]
+      },
+      "changedFiles": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "testsPassed": {
+        "type": "boolean"
+      }
+    }
+  },
+  "security-verifier": {
+    "type": "object",
+    "required": [
+      "agent",
+      "status",
+      "highestOpenSeverity",
+      "openCriticalHigh",
+      "findings",
+      "injectionAttempts"
+    ],
+    "properties": {
+      "agent": {
+        "enum": [
+          "security-verifier"
+        ]
+      },
+      "status": {
+        "enum": [
+          "DONE"
+        ]
+      },
+      "highestOpenSeverity": {
+        "enum": [
+          "CRITICAL",
+          "HIGH",
+          "MEDIUM",
+          "LOW",
+          "INFO",
+          "NONE"
+        ]
+      },
+      "openCriticalHigh": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "findings": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "severity",
+            "file",
+            "line",
+            "status"
+          ],
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "severity": {
+              "enum": [
+                "CRITICAL",
+                "HIGH",
+                "MEDIUM",
+                "LOW",
+                "INFO"
+              ]
+            },
+            "file": {
+              "type": "string"
+            },
+            "line": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "status": {
+              "enum": [
+                "OPEN",
+                "RESOLVED"
+              ]
+            }
+          }
+        }
+      },
+      "injectionAttempts": {
+        "type": "integer",
+        "minimum": 0
+      }
+    }
+  },
+  "unit-test-generator": {
+    "type": "object",
+    "required": [
+      "agent",
+      "testsResult",
+      "testsAdded",
+      "files",
+      "first"
+    ],
+    "properties": {
+      "agent": {
+        "enum": [
+          "unit-test-generator"
+        ]
+      },
+      "testsResult": {
+        "enum": [
+          "PASS",
+          "FAIL"
+        ]
+      },
+      "testsAdded": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "files": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "first": {
+        "type": "object",
+        "required": [
+          "F",
+          "I",
+          "R",
+          "S",
+          "T"
+        ],
+        "properties": {
+          "F": {
+            "enum": [
+              "ok",
+              "violated"
+            ]
+          },
+          "I": {
+            "enum": [
+              "ok",
+              "violated"
+            ]
+          },
+          "R": {
+            "enum": [
+              "ok",
+              "violated"
+            ]
+          },
+          "S": {
+            "enum": [
+              "ok",
+              "violated"
+            ]
+          },
+          "T": {
+            "enum": [
+              "ok",
+              "violated"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

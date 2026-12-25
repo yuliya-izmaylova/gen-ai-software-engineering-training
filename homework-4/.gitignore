@@ -1,0 +1,4 @@
+node_modules/
+.pipeline/
+*.log
+.DS_Store
