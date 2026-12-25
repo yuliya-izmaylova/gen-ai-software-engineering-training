@@ -9,7 +9,7 @@
  *   -> regression check (new tests must fail on the old code by assertion) -> summary
  *
  * Usage: npm run pipeline -- [--bug 001] [--root <project>] [--demo-flawed-research]
- *          [--no-regression-check] [--budget <usd per agent>] [--total-budget <usd>] [--dry-run]
+ *          [--no-regression-check] [--regression-only] [--budget <usd per agent>] [--total-budget <usd>] [--dry-run]
  * Exit codes: 0 all gates passed | 1 a stage failed | 2 a quality gate failed | 130 interrupted
  */
 const fs = require('node:fs');
@@ -249,9 +249,14 @@ function scopeCheck() {
 function regressionCheck(base) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'pipeline-base-'));
   try {
+    // Run from the repo top level: from a subfolder, git archive also filters by that subfolder's path
+    // inside the tree, which yields an EMPTY baseline when the project lives in a monorepo subfolder.
+    const top = git(['rev-parse', '--show-toplevel']).stdout.trim();
     const prefix = git(['rev-parse', '--show-prefix']).stdout.trim().replace(/\/$/, '');
-    const a = sh(`git archive "${base}${prefix ? ':' + prefix : ''}" | tar -x -C "${tmp}"`);
+    const a = sh(`git archive "${base}${prefix ? ':' + prefix : ''}" | tar -x -C "${tmp}"`, top);
     if (a.status) throw new Error(`git archive failed: ${a.stderr}`);
+    const missing = cfg.srcDirs.filter((d) => !fs.existsSync(path.join(tmp, d)));
+    if (missing.length) throw new Error(`Baseline copy is incomplete (missing ${missing.join(', ')}); refusing to judge the tests against it.`);
     if (fs.existsSync(path.join(ROOT, 'node_modules'))) fs.symlinkSync(path.join(ROOT, 'node_modules'), path.join(tmp, 'node_modules'));
     const added = git(['ls-files', '--others', '--exclude-standard', '--', ...cfg.testDirs]).stdout.split('\n').filter(Boolean);
     if (!added.length) throw new GateError('Regression check: no new test files were added.');
@@ -303,6 +308,15 @@ function writeSummary(gates, outcome) {
 (async () => {
   if (flag('dry-run')) {
     for (const n of Object.keys(agents)) console.log(`${n.padEnd(20)} ${agents[n].def.model.padEnd(7)} writes: ${scopeFor(n).join(' ')}`);
+    return;
+  }
+  if (flag('regression-only')) {                          // re-check the current tests against HEAD, no agents
+    try {
+      const t = runTests(ROOT, { cfg });
+      if (t.status !== 0) throw new GateError(`Current tests fail:\n${tail(t, 1500)}`);
+      console.log(`> regression check against ${git(['rev-parse', '--short', 'HEAD']).stdout.trim()} (test sandbox: ${SANDBOX})`);
+      console.log(`✔ regression check: ${regressionCheck(git(['rev-parse', 'HEAD']).stdout.trim())}`);
+    } catch (e) { console.error(`✘ ${e.message}`); process.exit(e instanceof GateError ? 2 : 1); }
     return;
   }
   const gates = [];
