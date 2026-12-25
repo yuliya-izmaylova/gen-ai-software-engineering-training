@@ -230,12 +230,25 @@ function fingerprint() {
   cfg.srcDirs.forEach((d) => walk(path.join(ROOT, d)));
   return h.digest('hex');
 }
-function scopeCheck() {
+// Working-tree entries (relative path -> {code, hash}). The snapshot taken at preflight lets the scope check
+// ignore the user's own pre-existing changes and judge only what changed during the run.
+function treeState() {
   const prefix = git(['rev-parse', '--show-prefix']).stdout.trim();   // project may live in a monorepo subfolder
-  const bad = [];
+  const state = new Map();
   for (const l of git(['status', '--porcelain', '-uall', '--', '.']).stdout.split('\n').filter(Boolean)) {
-    const code = l.slice(0, 2);
     const f = l.slice(3).split(' -> ').pop().replace(/^"|"$/g, '').slice(prefix.length);  // renames: "old -> new"
+    const abs = path.join(ROOT, f);
+    const hash = fs.existsSync(abs) && fs.statSync(abs).isFile() ? crypto.createHash('sha256').update(fs.readFileSync(abs)).digest('hex') : 'missing';
+    state.set(f, { code: l.slice(0, 2), hash, line: l });
+  }
+  return state;
+}
+let preexisting = new Map();
+function scopeCheck() {
+  const bad = [];
+  for (const [f, { code, hash, line: l }] of treeState()) {
+    const before = preexisting.get(f);
+    if (before && before.hash === hash) continue;                     // user's own change, untouched by agents
     const inTests = cfg.testDirs.some((d) => f.startsWith(d + '/'));
     const ok = inTests || cfg.srcDirs.some((d) => f.startsWith(d + '/')) || f.startsWith(BUG + '/') || f.startsWith('.pipeline/');
     if (!ok) bad.push(`outside scope: ${l}`);
@@ -291,6 +304,8 @@ function preflight() {
   fs.rmSync(path.join(ROOT, BUG, 'status'), { recursive: true, force: true });   // stale outputs must not satisfy the gates
   for (const f of ['research/codebase-research.md', 'research/verified-research.md', 'implementation-plan.md', 'fix-summary.md', 'security-report.md', 'test-report.md', 'handoffs.md', 'pipeline-summary.md'])
     fs.rmSync(path.join(ROOT, BUG, f), { force: true });
+  preexisting = treeState();
+  if (preexisting.size) console.log(`> ${preexisting.size} pre-existing change(s) outside ${[...cfg.srcDirs, ...cfg.testDirs].join(', ')} noted; the scope check judges only what changes during the run`);
   return base;
 }
 
