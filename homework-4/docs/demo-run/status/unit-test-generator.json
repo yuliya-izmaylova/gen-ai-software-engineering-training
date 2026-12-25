@@ -1,0 +1,16 @@
+{
+  "agent": "unit-test-generator",
+  "testsResult": "PASS",
+  "testsAdded": 53,
+  "files": [
+    "tests/cart.test.js",
+    "tests/server.test.js"
+  ],
+  "first": {
+    "F": "ok",
+    "I": "ok",
+    "R": "ok",
+    "S": "ok",
+    "T": "ok"
+  }
+}

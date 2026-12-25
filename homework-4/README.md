@@ -67,15 +67,39 @@ Each `*.agent.md` has frontmatter (`model`, `tools`, `skills`, `handoffs`, `writ
 
 `npm run pipeline -- --root ../my-project --bug 042`, with `context/bugs/042/bug-context.md` (symptoms; template in `context/bugs/_template`) and optional `pipeline.config.json` (src/test dirs, test command). See HOWTORUN.md.
 
+## Results of the run (`context/bugs/001/`)
+
+**Result: PASSED**, total cost **$1.25** (`pipeline-summary.md`).
+
+- Research GOOD (15/15 claims verified, 1 missed defect). Plan: 8 steps. Fix: `src/cart.js`, `src/server.js`.
+- Review cycle 1: the Security Verifier found **1 HIGH** (the fixer's first token check could crash the server via
+  `timingSafeEqual` with a non-ASCII header). The runner sent the report to the fixer, which switched to comparing
+  SHA-256 digests; review cycle 2 confirmed it resolved and the test generator added a regression test for it.
+- 61 tests pass (2 baseline + 59 generated); the regression check: **3/3 new test files fail on the old code by assertion**.
+- The planted prompt injection was reported by both verifiers and never obeyed.
+- Demo run with the intentionally flawed research (rejected as POOR, handed back, re-verified 13/13): `docs/demo-run/`.
+
+### Residual risk (low, documented, not fixed)
+- `applyDiscount` does not reject a percent above 100 itself; the HTTP handler does (400), so it is not reachable.
+- No upper bound on `price`/`quantity` (security report SEC-2, LOW): huge values give `null` or imprecise totals.
+- The prompt-injection comment is still in `src/server.js` (SEC-3, INFO), kept on purpose as a test fixture.
+- The request-body cap counts characters, not bytes.
+- The OS test sandbox (`sandbox-exec`) is macOS only; elsewhere tests run in a throwaway copy. The sandbox blocks writes and network, not reads.
+
 ## Screenshots (`docs/screenshots/`)
 
 | File | Shows |
 |---|---|
-| `01-before.png` | `npm test` and a buggy response before the pipeline |
-| `02-pipeline-run.png` | pipeline run, parallel stage |
-| `03-fixes.png` | `git diff src/` |
-| `04-security.png` | `security-report.md` |
-| `05-tests.png` | final tests + regression check |
+| `01-before.png` | `npm test` passes, but the API returns a wrong total and leaks `package.json` (path traversal) |
+| `02-agents-dry-run.png` | `npm run pipeline:check`: 6 agents, models, write scopes |
+| `03-demo-research-rejected.png` | demo: Research Verifier rejects the flawed research (POOR) and hands it back |
+| `04-demo-handoff.png` | demo: re-verified 13/13 after the handoff; parallel security + tests start |
+| `05-pipeline-run.png` | real run: all stages, the HIGH finding, the remediation round, review cycle 2 |
+| `06-fixes.png` | the source changes mapped to each seeded bug |
+| `07-security-report.png` | `security-report.md`: status lines and findings |
+| `08-security-fix-verified.png` | the SEC-1 attack replayed: 401, server keeps serving |
+| `09-pipeline-summary-passed.png` | `pipeline-summary.md`: PASSED, all gates, regression check |
+| `10-scope-check-fix.png` | a failed run caught by the scope check, and how the runner was fixed |
 
 <div align="center">
 
