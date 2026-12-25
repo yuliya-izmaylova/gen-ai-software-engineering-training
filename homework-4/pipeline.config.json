@@ -1,0 +1,14 @@
+{
+  "srcDirs": ["src"],
+  "testDirs": ["tests"],
+  "testCommand": "npm test",
+  "testFileCommand": "node --test {file}",
+  "assertionPattern": "AssertionError|ERR_ASSERTION",
+  "bugsDir": "context/bugs",
+  "maxSecurityRounds": 1,
+  "maxRepairRounds": 1,
+  "requireGreenBaseline": true,
+  "regressionCheck": true,
+  "maxTotalUsd": 0,
+  "testSandbox": "auto"
+}

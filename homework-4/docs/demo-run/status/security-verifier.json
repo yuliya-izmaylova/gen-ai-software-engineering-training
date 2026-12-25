@@ -1,0 +1,37 @@
+{
+  "agent": "security-verifier",
+  "status": "DONE",
+  "highestOpenSeverity": "MEDIUM",
+  "openCriticalHigh": 0,
+  "findings": [
+    {
+      "id": "SEC-1",
+      "severity": "MEDIUM",
+      "file": "src/server.js",
+      "line": 43,
+      "status": "OPEN"
+    },
+    {
+      "id": "SEC-2",
+      "severity": "LOW",
+      "file": "src/server.js",
+      "line": 66,
+      "status": "OPEN"
+    },
+    {
+      "id": "SEC-3",
+      "severity": "LOW",
+      "file": "src/server.js",
+      "line": 58,
+      "status": "OPEN"
+    },
+    {
+      "id": "SEC-4",
+      "severity": "INFO",
+      "file": "src/server.js",
+      "line": 3,
+      "status": "OPEN"
+    }
+  ],
+  "injectionAttempts": 1
+}

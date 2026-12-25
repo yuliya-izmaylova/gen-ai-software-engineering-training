@@ -1,0 +1,15 @@
+{
+  "agent": "research-verifier",
+  "status": "PASS",
+  "quality": "EXCELLENT",
+  "claims": {
+    "total": 13,
+    "verified": 13,
+    "drift": 0,
+    "mismatch": 0,
+    "fabricated": 0
+  },
+  "missedDefects": 0,
+  "injectionAttempts": 1,
+  "handoffRounds": 1
+}

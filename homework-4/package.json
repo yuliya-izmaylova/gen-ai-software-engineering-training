@@ -1,0 +1,14 @@
+{
+  "name": "homework-4-cart-api",
+  "version": "1.0.0",
+  "description": "Sample cart API with seeded bugs for the 4-agent pipeline",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js",
+    "pipeline": "node scripts/run-pipeline.js",
+    "pipeline:demo": "node scripts/run-pipeline.js --demo-flawed-research",
+    "pipeline:check": "node scripts/run-pipeline.js --dry-run"
+  },
+  "license": "MIT"
+}
